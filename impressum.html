@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Impressum – NoMoreManual</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas><div id="prog"></div>
+<header class="top"><a class="logo gl" href="index.html">◆ NoMoreManual</a>
+<div class="pillnav gl"><a href="leistungen.html">Leistungen</a><a href="projekte.html">Projekte</a><a href="kontakt.html">Kontakt</a><button id="th" aria-label="Design wechseln">◐</button>
+<button id="mb" aria-label="Menü öffnen" aria-expanded="false" aria-controls="sb"><span></span><span></span><span></span></button></div></header>
+<div id="drawer"><div id="scrim"></div>
+<aside id="sb" aria-hidden="true"><button id="sbx" aria-label="Menü schließen">✕</button>
+<div class="sl"><a href="index.html" style="--i:0">Home</a><a href="leistungen.html" class=on style="--i:1">Leistungen</a><a href="projekte.html" style="--i:2">Projekte</a><a href="ueber-mich.html" style="--i:3">Über mich</a><a href="zusammenarbeit.html" style="--i:4">Zusammenarbeit</a><a href="standort.html" style="--i:5">Standort</a><a href="kontakt.html" style="--i:6">Kontakt</a></div><div class="legal2"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></aside></div>
+<main><!-- TODO: placeholders in square brackets must be filled in; have the texts reviewed legally before launch. --><section class="sub doc" style="max-width:760px"><h1>Impressum</h1>
+<h3>Angaben gemäß § 5 DDG</h3>
+<p>NoMoreManual<br>Inhaber: Dr.-Ing. Diyar Altinses<br>Opmünder Weg 27<br>59494 Soest</p>
+<h3>Kontakt</h3><p>E-Mail: diyaraltinses@outlook.de<br></p>
+  
+  <h3>Umsatzsteuer</h3><p>Kleinunternehmer gemäß § 19 UStG, keine Ausweisung von Umsatzsteuer</p>
+<h3>Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)</h3><p>Dr.-Ing. Diyar Altinses, Anschrift wie oben</p>
+<h3>Verbraucherstreitbeilegung</h3><p>Wir sind weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<h3>Haftung für Inhalte</h3><p>Die Inhalte dieser Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität übernehmen wir jedoch keine Gewähr. Als Diensteanbieter sind wir für eigene Inhalte nach den allgemeinen Gesetzen verantwortlich; wir sind jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen. Bei Bekanntwerden von Rechtsverletzungen entfernen wir entsprechende Inhalte umgehend.</p>
+<h3>Haftung für Links</h3><p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für diese fremden Inhalte übernehmen wir keine Gewähr; verantwortlich ist stets der jeweilige Anbieter. Bei Bekanntwerden von Rechtsverletzungen entfernen wir solche Links umgehend.</p>
+<h3>Urheberrecht</h3><p>Die durch uns erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Vervielfältigung, Bearbeitung und Verbreitung außerhalb der Grenzen des Urheberrechts bedürfen der Zustimmung des jeweiligen Autors bzw. Erstellers.</p>
+<h3>Hinweis zum KI-Assistenten</h3><p>Auf dieser Website steht ein KI-Assistent bereit. Seine Antworten werden automatisiert erzeugt, sind unverbindlich und ersetzen weder eine individuelle Beratung noch ein Angebot. Verbindliche Aussagen erhalten Sie ausschließlich von uns persönlich.</p>
+</section></main>
+<button id="cbtn" class="fab" aria-label="KI-Assistent öffnen" aria-expanded="false" aria-controls="cpanel"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></button>
+<section id="cpanel" class="gl" role="dialog" aria-label="KI-Assistent" hidden>
+<header><div><b>KI-Assistent</b><small>Antworten sind automatisiert und unverbindlich</small></div><button id="cx" aria-label="Chat schließen">✕</button></header>
+<div id="cgate"><p>Ich bin der KI-Assistent von NoMoreManual. Beschreiben Sie Ihr Anliegen, dann gebe ich Ihnen eine erste Einschätzung, wie ein Projekt aussehen könnte.</p>
+<p class="sm">Mit dem Start werden Ihre Eingaben zur Beantwortung an unseren Dienstleister Cloudflare (USA) übertragen. Bitte geben Sie keine vertraulichen oder personenbezogenen Daten ein. Details in der <a href="datenschutz.html#chatbot">Datenschutzerklärung</a>.</p>
+<button class="btn p" id="cstart" type="button">Einverstanden – Chat starten</button></div>
+<div id="cmsgs" hidden></div><div id="cchips" hidden><button type="button">Ich möchte einen Prozess automatisieren</button><button type="button">Wir brauchen eine KI-Schulung</button><button type="button">Ich brauche eine Website oder Web-App</button></div>
+<form id="cform" hidden><input id="cin" maxlength="800" placeholder="Ihre Frage …" autocomplete="off" aria-label="Nachricht"><button aria-label="Senden"><svg viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg></button></form>
+</section>
+<footer>© 2026 NoMoreManual · Dr.-Ing. Diyar Altinses · <a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><br>
+<a href="https://www.linkedin.com/in/diyar-altinses-aa91a5376/" target="_blank" rel="noopener">LinkedIn</a><a href="https://scholar.google.com/citations?user=paBTWJ4AAAAJ" target="_blank" rel="noopener">Google Scholar</a></footer>
+<script src="assets/config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
