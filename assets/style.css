@@ -1,3 +1,4 @@
+
 :root{--bg:#070b16;--fg:#e8ecf8;--mut:#93a0c0;--card:rgba(255,255,255,.05);--bd:rgba(255,255,255,.1);--a:#6ee7ff;--b:#a78bfa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f8fe;--fg:#10152a;--mut:#53607f;--card:rgba(10,20,60,.05);--bd:rgba(10,20,60,.12);--a:#0a7bd6;--b:#6d3fe0}}
 :root[data-theme="light"]{--bg:#f6f8fe;--fg:#10152a;--mut:#53607f;--card:rgba(10,20,60,.05);--bd:rgba(10,20,60,.12);--a:#0a7bd6;--b:#6d3fe0}
@@ -264,7 +265,7 @@ border-radius:99px;background:var(--card);color:var(--mut);font-size:.9rem}
 .orb{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite}
 .collab .card{display:block}.collab .card .ico{margin-bottom:12px}
 
-.device{position:relative;max-width:980px;margin:34px auto 0;
+.device{position:relative;max-width:980px;margin:22px auto 0;
 filter:drop-shadow(0 30px 60px color-mix(in srgb,var(--a) 22%,transparent))}
 .frame{position:relative;border-radius:22px;padding:2px;overflow:hidden}
 .frame::before{content:"";position:absolute;inset:-60%;
@@ -291,3 +292,14 @@ background:color-mix(in srgb,var(--bg) 60%,transparent);backdrop-filter:blur(10p
 border:1px solid var(--bd);animation:bob 5s ease-in-out infinite}
 .tagb.t1{top:-14px;right:24px}.tagb.t2{bottom:26px;left:-8px;animation-delay:-2s}.tagb.t3{bottom:-14px;right:60px;animation-delay:-3.5s}
 @keyframes bob{50%{transform:translateY(-8px)}}
+.sctabs{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0 0}
+.sctab{display:inline-flex;align-items:center;padding:9px 18px;border-radius:99px;border:1px solid var(--bd);background:var(--card);
+color:var(--mut);transition:all .25s}
+.sctab b{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border-radius:50%;
+background:var(--a);color:#06101f;font-size:.75rem}
+.sctab:hover{border-color:var(--a);color:var(--a)}
+.sctab.on{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#06101f;font-weight:600}
+.sctab.on b{background:#06101f;color:var(--a)}
+.arr{width:40px;height:12px;overflow:visible}
+.arr .aw{fill:none;stroke:var(--a);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.scp{animation:msg .5s both}.scp h3{text-align:center;margin:22px 0 4px}.scp .lead{text-align:center;margin:0 auto}

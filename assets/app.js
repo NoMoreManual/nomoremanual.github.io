@@ -118,6 +118,18 @@
     sync();
   });
 
+  // Showcase tabs: switch between demo videos (hidden panels pause automatically).
+  $$(".sctab").forEach(function (tab) {
+    tab.onclick = function () {
+      $$(".sctab").forEach(function (t) {
+        var on = t === tab;
+        t.classList.toggle("on", on);
+        t.setAttribute("aria-selected", String(on));
+      });
+      $$(".scp").forEach(function (p) { p.hidden = p.id !== tab.dataset.t; });
+    };
+  });
+
   // Project filter.
   $$("#flt .pill").forEach(function (b) {
     b.onclick = function () {
