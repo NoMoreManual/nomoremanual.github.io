@@ -96,6 +96,28 @@
     b.addEventListener("pointerleave", function () { b.style.transform = ""; });
   });
 
+  // Demo videos: autoplay while visible, pause when scrolled away, manual pause is respected.
+  $$(".device").forEach(function (dev) {
+    var v = $("video", dev), btn = $(".vplay", dev), manual = false;
+    if (!v || !btn) { return; }
+    var sync = function () { dev.classList.toggle("paused", v.paused); };
+    v.addEventListener("play", sync);
+    v.addEventListener("pause", sync);
+    btn.onclick = function () {
+      manual = !v.paused;
+      if (v.paused) { v.play().catch(function () { /* blocked */ }); } else { v.pause(); }
+    };
+    if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && !manual) { v.play().catch(function () { /* blocked */ }); }
+          else if (!e.isIntersecting) { v.pause(); }
+        });
+      }, { threshold: 0.4 }).observe(dev);
+    }
+    sync();
+  });
+
   // Project filter.
   $$("#flt .pill").forEach(function (b) {
     b.onclick = function () {
