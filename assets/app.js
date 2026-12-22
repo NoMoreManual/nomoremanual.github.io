@@ -130,6 +130,16 @@
     };
   });
 
+  // Live website preview: load the embedded page only after a click.
+  var liveBtn = $("#liveload");
+  if (liveBtn) {
+    liveBtn.onclick = function () {
+      var frame = $("iframe[data-src]");
+      frame.src = frame.dataset.src;
+      $(".device.live").classList.add("loaded");
+    };
+  }
+
   // Project filter.
   $$("#flt .pill").forEach(function (b) {
     b.onclick = function () {
