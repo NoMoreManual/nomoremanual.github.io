@@ -295,11 +295,6 @@ border:1px solid var(--bd);animation:bob 5s ease-in-out infinite}
 .sctabs{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0 0}
 .sctab{display:inline-flex;align-items:center;padding:9px 18px;border-radius:99px;border:1px solid var(--bd);background:var(--card);
 color:var(--mut);transition:all .25s}
-.sctab b{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border-radius:50%;
-background:var(--a);color:#06101f;font-size:.75rem}
 .sctab:hover{border-color:var(--a);color:var(--a)}
 .sctab.on{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#06101f;font-weight:600}
-.sctab.on b{background:#06101f;color:var(--a)}
-.arr{width:40px;height:12px;overflow:visible}
-.arr .aw{fill:none;stroke:var(--a);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .scp{animation:msg .5s both}.scp h3{text-align:center;margin:22px 0 4px}.scp .lead{text-align:center;margin:0 auto}
