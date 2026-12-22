@@ -134,6 +134,8 @@
   var liveBtn = $("#liveload");
   if (liveBtn) {
     liveBtn.onclick = function () {
+      // Push the embedded page's scrollbar out of the clipped frame (width of this browser's scrollbar).
+      root.style.setProperty("--sbw", Math.max(0, innerWidth - root.clientWidth) + "px");
       var frame = $("iframe[data-src]");
       frame.src = frame.dataset.src;
       $(".device.live").classList.add("loaded");

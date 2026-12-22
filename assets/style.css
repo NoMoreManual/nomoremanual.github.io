@@ -301,22 +301,12 @@ color:var(--mut);transition:all .25s}
 .sctab.on{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#06101f;font-weight:600}
 .scp{animation:msg .5s both}.scp h3{text-align:center;margin:22px 0 4px}.scp .lead{text-align:center;margin:0 auto}
 
-.live .screen{aspect-ratio:16/10}
+.live .screen{aspect-ratio:16/10;overflow:hidden}
 .live .screen::after{display:none}
-.live iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#0d0c0b}
+.live iframe{position:absolute;top:0;left:0;width:calc(100% + var(--sbw,0px));height:100%;border:0;background:#0d0c0b}
 .gate{position:absolute;inset:0;z-index:2;display:grid;place-content:center;justify-items:center;gap:10px;padding:20px;
 text-align:center;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .gate p{margin:0;color:var(--mut);max-width:34ch}
 .live.loaded .gate{display:none}
 .refbtns{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:20px}
 @media (max-width:700px){.live .screen{aspect-ratio:3/4}}
-
-/* Hide all scrollbars while embedded; scrolling by wheel and touch keeps working. */
-html.embedded,
-html.embedded * {
-  scrollbar-width: none;
-}
-html.embedded::-webkit-scrollbar,
-html.embedded *::-webkit-scrollbar {
-  display: none;
-}
